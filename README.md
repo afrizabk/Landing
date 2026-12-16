@@ -1,7 +1,7 @@
 # Afriza Bagus - profile landing page
 
 A single-page profile landing page rebuilt from the design captured at
-https://afriza.js.org/ : a full-screen mountain backdrop that drifts slowly,
+https://afriza.merotik.web.id : a full-screen mountain backdrop that drifts slowly,
 a diagonal light overlay, the name and tagline centered on screen, six round
 social icon buttons and a footer line.
 
