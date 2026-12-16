@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <g fill="#fff">
+    <polygon points="-350,0 650,1000 0,1000 0,0" fill-opacity="0.225"/>
+    <polygon points="0,0 1000,1000 0,1000 0,0" fill-opacity="0.15"/>
+    <polygon points="350,0 1350,1000 0,1000 0,0" fill-opacity="0.075"/>
+  </g>
+  <g stroke="#fff" stroke-opacity="0.45" stroke-width="0.5">
+    <line x1="-350" y1="0" x2="650" y2="1000"/>
+    <line x1="0" y1="0" x2="1000" y2="1000"/>
+    <line x1="350" y1="0" x2="1350" y2="1000"/>
+  </g>
+</svg>
